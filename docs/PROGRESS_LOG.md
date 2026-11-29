@@ -8,9 +8,8 @@
   2. `docs/FEATURES.md`
   3. `docs/RULES.md`
   4. `docs/TASKS.md`
-  5. `docs/MASTER_PROMPT.md`
-  6. `docs/PROGRESS_LOG.md`
-  7. `docs/BENCHMARK_REPORT.md`
+  5. `docs/PROGRESS_LOG.md`
+  6. `docs/BENCHMARK_REPORT.md`
 
 ---
 
